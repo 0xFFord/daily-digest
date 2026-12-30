@@ -1,0 +1,4 @@
+# Everything about you lives here: settings, sources, past editions, journal.
+/private/
+__pycache__/
+.DS_Store
