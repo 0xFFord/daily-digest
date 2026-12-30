@@ -53,22 +53,15 @@ Evening · 2027-05-14
 
 ## Set it up
 
-You need T3 Code 0.1.18 or newer with an agent signed in, Python 3.9 or newer, and a computer that is awake at both hours. It was tested on macOS with Claude Sonnet, on a nightly build of T3 Code 0.1.19. Linux should work, but nobody has tried it yet.
+Paste this into any thread in T3 Code, with the agent and model you want to write your digest:
 
-1. Get the files:
+```text
+Set up the daily digest from https://github.com/0xFFord/daily-digest for me. Clone it to ~/daily-digest, then read SETUP.md in that folder and follow it from step 1.
+```
 
-   ```sh
-   git clone https://github.com/0xFFord/daily-digest.git ~/daily-digest
-   ```
+The agent downloads it, adds it to T3 Code as a project and gives you a link to a new thread, where the setup goes on and where your digest will arrive. There it asks about your hours, language, tasks and interests, shows you a rehearsal, and then schedules both editions. To pause the digest, switch off its two scheduled tasks in T3 Code; to move or remove it, ask the agent.
 
-2. Add `~/daily-digest` as a project in T3 Code and open a new thread in it. Choose the model you want to write your digest, because every later edition uses that thread's model.
-3. Send this:
-
-   ```text
-   Read SETUP.md and set up the digest with me.
-   ```
-
-The agent asks about your hours, language, tasks and interests, shows you a rehearsal, and then schedules both editions. To pause the digest, switch off its two scheduled tasks in T3 Code; to move or remove it, ask the agent.
+You need T3 Code 0.1.18 or newer with an agent signed in, git, Python 3.9 or newer, and a computer that is awake at both hours. Any agent that T3 Code gives its own tools to should do. The whole setup was tested on macOS with Claude and Gemini on a nightly build of T3 Code 0.1.19; with Codex, the download and a posted edition. Linux should work, but nobody has tried it yet.
 
 ## Before you switch it on
 
